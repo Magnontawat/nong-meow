@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>น้องเหมียว</title>
+<style>
+  html, body { margin: 0; overflow: hidden; background: transparent; user-select: none; }
+  body { width: 440px; height: 380px; font-family: "Leelawadee UI", "Segoe UI", sans-serif; }
+  canvas { position: absolute; left: 0; top: 0; width: 440px; height: 380px; }
+  #menu { position: absolute; left: 0; top: 0; }
+  button {
+    position: absolute; width: 74px; height: 74px; margin: -37px 0 0 -37px; padding: 0;
+    border: 3px solid #f2a65a; border-radius: 50%; background: #fffaf3; color: #5a3418;
+    font: 600 12px/1.25 inherit; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+    animation: pop .28s cubic-bezier(.3, 1.6, .5, 1) backwards;
+  }
+  button b { display: block; font-size: 24px; font-weight: 400; }
+  button:hover { background: #ffe8cc; transform: scale(1.08); }
+  button.small { width: 52px; height: 52px; margin: -26px 0 0 -26px; }
+  @keyframes pop { from { transform: scale(0); opacity: 0; } }
+</style>
+</head>
+<body>
+  <canvas id="stage" width="880" height="760"></canvas>
+  <div id="menu"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# source photo and pictures made straight from it (rights unknown, repo is public)
+reference.png
+cutout.png
+preview-front.*
+preview-angle.*
+preview-idle.gif
+# renders and Blender files: rebuild them with the scripts
+frames/
+walk/
+play/
+sit/
+sleep/
+wake/
+preview*
+*.blend
+*.blend1
+*.log
+*.npy
