@@ -12,6 +12,7 @@ sit/
 sleep/
 wake/
 preview*
+!preview*.py
 *.blend
 *.blend1
 *.log
