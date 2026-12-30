@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Next CRUD Template",
-  description: "Next.js + TypeScript + Tailwind CRUD starter",
+  title: "Nong Meow",
+  description: "Nong Meow",
 };
 
 export default function RootLayout({
